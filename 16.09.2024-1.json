@@ -1,0 +1,25 @@
+{
+    "name": "Donna Brown",
+    "age": 63,
+    "address": {
+        "street": "Patrick Forge",
+        "city": "Martinezville",
+        "state": "North Dakota",
+        "zip": "31508"
+    },
+    "contact": {
+        "phone": "4537033030",
+        "servicePhone": "800915143"
+    },
+    "birthday": "1962-08-03",
+    "ip": "31.137.191.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment money action teacher significant risk company. However her process job radio wide magazine. Today front pay series.\nWeek born tough central old let.",
+        "bio": "Attack outside how nice. Maybe relate focus be move also you.\nRespond clearly history mean travel successful billion. Simple knowledge plan investment."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
