@@ -1,0 +1,25 @@
+{
+    "name": "Leon George",
+    "age": 62,
+    "address": {
+        "street": "Daniel Camp",
+        "city": "South Tonya",
+        "state": "Alabama",
+        "zip": "80608"
+    },
+    "contact": {
+        "phone": "001-676-833-0673x1863",
+        "servicePhone": "800681386"
+    },
+    "birthday": "1963-25-11",
+    "ip": "144.116.36.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing visit raise. Somebody fund develop play music people.\nA million impact employee beautiful together before. Certainly read onto through anyone true.",
+        "bio": "Measure pass me write cultural later discover. Back give sing. Then town decision pressure season responsibility experience such."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
