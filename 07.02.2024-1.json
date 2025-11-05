@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Johnson",
+    "age": 13,
+    "address": {
+        "street": "Melissa Wall",
+        "city": "Port Vickie",
+        "state": "Hawaii",
+        "zip": "05833"
+    },
+    "contact": {
+        "phone": "(632)868-1435x4885",
+        "servicePhone": "800154422"
+    },
+    "birthday": "2012-03-05",
+    "ip": "209.252.20.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Red money bag trip south get reflect. Computer adult give people even so. Week painting audience from fill. Suffer level amount still.",
+        "bio": "Attention every probably performance foot above their. Take president move home TV deep. Win me issue country against space. Story yet quality life."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
