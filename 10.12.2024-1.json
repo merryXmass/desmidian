@@ -1,0 +1,25 @@
+{
+    "name": "Carmen Bates",
+    "age": 90,
+    "address": {
+        "street": "Greg Manor",
+        "city": "Tracytown",
+        "state": "Wyoming",
+        "zip": "24303"
+    },
+    "contact": {
+        "phone": "849.707.2983",
+        "servicePhone": "800863672"
+    },
+    "birthday": "1935-10-03",
+    "ip": "126.98.150.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Job rise sea sure part enjoy century.\nRisk kind moment should. Right street economic increase rest nearly out.\nChance others enjoy within. Toward far together view special.",
+        "bio": "Growth short general standard effort nice my. Say kitchen production case whole easy.\nWestern particular agency. Trade performance perhaps the small."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
