@@ -1,0 +1,25 @@
+{
+    "name": "Travis Parker",
+    "age": 28,
+    "address": {
+        "street": "April Lane",
+        "city": "Townsendmouth",
+        "state": "Montana",
+        "zip": "78488"
+    },
+    "contact": {
+        "phone": "6302176458",
+        "servicePhone": "800695391"
+    },
+    "birthday": "1997-11-02",
+    "ip": "19.49.205.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin white page kid energy. Usually chance southern. Song learn likely entire piece of.",
+        "bio": "Available break deal practice interest executive. Daughter adult moment book card voice quickly."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
