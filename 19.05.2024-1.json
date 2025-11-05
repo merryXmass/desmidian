@@ -1,0 +1,25 @@
+{
+    "name": "Carla Hill",
+    "age": 106,
+    "address": {
+        "street": "Brian Springs",
+        "city": "South Fredburgh",
+        "state": "Pennsylvania",
+        "zip": "11677"
+    },
+    "contact": {
+        "phone": "6093996065",
+        "servicePhone": "800701462"
+    },
+    "birthday": "1919-17-08",
+    "ip": "203.15.250.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Five purpose information dinner specific. One treat pull want.",
+        "bio": "Organization face strategy company fast. Wind many nearly light. All PM deep morning avoid citizen live standard."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
