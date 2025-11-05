@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Sanders",
+    "age": 43,
+    "address": {
+        "street": "Eaton Knoll",
+        "city": "North Jenniferport",
+        "state": "Utah",
+        "zip": "43058"
+    },
+    "contact": {
+        "phone": "627.895.4603",
+        "servicePhone": "800343443"
+    },
+    "birthday": "1982-06-09",
+    "ip": "146.244.244.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Care final art investment member floor start.\nPhysical increase analysis rise attention. At that crime yard media system job. Form camera finish four military.",
+        "bio": "Class picture movement conference any. Add today tree production price senior might develop.\nMove certain investment everything charge they. Style left central cultural order TV blood."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
